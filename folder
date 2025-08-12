@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kayseri 2050 Landing Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <h1>Merhaba, Kayseri 2050!</h1>
+
+</body>
+</html>
+<nav>
+  <a href="#" class="logo">Logo</a>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero-section">
+  <div class="hero-text">
+    <h1>Welcome to Kayseri 2050</h1>
+    <p>Shaping the future of Kayseri with innovative solutions.</p>
+    <button>Get Started</button>
+  </div>
+  <div class="hero-image">
+    <!-- Placeholder image -->
+    <img src="https://via.placeholder.com/400x300" alt="Kayseri 2050" />
+  </div>
+</header>
